@@ -11,6 +11,8 @@
 
 A VR enthusiast for several years, I decided to create VR mods mainly targeting arcade, gameplay-driven games, with VR controls simplified as much as possible.
 
+This project was made possible thanks to AI, which helped me design and build these mods.
+
 ## Ion Fury (VRaymand VR-Mod)
 
 This mod brings **Ion Fury** to virtual reality. Built on the legendary Build engine, it delivers pure 90s-style action with modern level design, now playable in VR.
