@@ -28,7 +28,22 @@ This mod was designed and tested with **Virtual Desktop** and the **VDXR** runti
 
 ## Installation
 
-Coming soon.
+1. Open the mod's zip file.
+2. Drop the **IonFuryVR** folder into the game's directory (for example `C:\Program Files (x86)\Steam\steamapps\common\Ion Fury`).
+
+Your game folder should look like this:
+
+![IonFuryVR folder in the Ion Fury game directory](docs/install.png)
+
+3. Start **Virtual Desktop** (with the **VDXR** runtime).
+
+![Virtual Desktop Streamer: OpenXR Runtime set to VDXR](docs/vdxr.png)
+
+4. Open the **IonFuryVR** folder and run the launcher **Run Ion FURY VR.bat**:
+
+![Run Ion FURY VR.bat launcher in the IonFuryVR folder](docs/launch.png)
+
+The game should then launch in VR.
 
 ## Status
 
