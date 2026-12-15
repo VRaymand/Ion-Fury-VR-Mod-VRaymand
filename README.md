@@ -1,10 +1,15 @@
 ```
- _    ______                                        __
-| |  / / __ \____ ___  ______ ___  ____ _____  ____/ /
-| | / / /_/ / __ `/ / / / __ `__ \/ __ `/ __ \/ __  / 
-| |/ / _, _/ /_/ / /_/ / / / / / / /_/ / / / / /_/ /  
-|___/_/ |_|\__,_/\__, /_/ /_/ /_/\__,_/_/ /_/\__,_/   
-                /____/                                
+    ________  _   __   ________  ________  __   _    ______        __  ___          __
+   /  _/ __ \/ | / /  / ____/ / / / __ \ \/ /  | |  / / __ \      /  |/  /___  ____/ /
+   / // / / /  |/ /  / /_  / / / / /_/ /\  /   | | / / /_/ /_____/ /|_/ / __ \/ __  /
+ _/ // /_/ / /|  /  / __/ / /_/ / _, _/ / /    | |/ / _, _/_____/ /  / / /_/ / /_/ /
+/___/\____/_/ |_/  /_/    \____/_/ |_| /_/     |___/_/ |_|     /_/  /_/\____/\__,_/
+    __             _    ______                                        __
+   / /_  __  __   | |  / / __ \____ ___  ______ ___  ____ _____  ____/ /
+  / __ \/ / / /   | | / / /_/ / __ `/ / / / __ `__ \/ __ `/ __ \/ __  /
+ / /_/ / /_/ /    | |/ / _, _/ /_/ / /_/ / / / / / / /_/ / / / / /_/ /
+/_.___/\__, /     |___/_/ |_|\__,_/\__, /_/ /_/ /_/\__,_/_/ /_/\__,_/
+      /____/                      /____/
 ```
 
 ## INTRO
@@ -12,6 +17,8 @@
 A VR enthusiast for several years, I decided to create VR mods mainly targeting arcade, gameplay-driven games, with VR controls simplified as much as possible.
 
 This project was made possible thanks to AI, which helped me design and build these mods.
+
+Please note: this is an **unofficial mod**. It is not affiliated with or endorsed by the game's developers or publishers.
 
 ## Ion Fury (VRaymand VR-Mod)
 
