@@ -7,14 +7,20 @@
                 /____/                                
 ```
 
-# Ion Fury (VRaymand VR-Mod)
+## INTRO
 
 A VR enthusiast for several years, I decided to create VR mods mainly targeting arcade, gameplay-driven games, with VR controls simplified as much as possible.
 
-These games weren't picked at random: they are among the top boomer shooters of the last 10 years.
-If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy these games and try the VR mod.
+## Ion Fury (VRaymand VR-Mod)
 
-All mods were designed and tested with **Virtual Desktop** and the **VDXR** runtime.
+This mod brings **Ion Fury** to virtual reality. Built on the legendary Build engine, it delivers pure 90s-style action with modern level design, now playable in VR.
+
+This game wasn't picked at random: it is one of the top 10 arcade retro FPS shooters of the last 10 years.
+If you loved Doom, Quake or Wolfenstein, I seriously encourage you to buy Ion Fury and try the VR mod.
+
+🛒 **[Buy Ion Fury on Steam](https://store.steampowered.com/app/562860/Ion_Fury/)**
+
+This mod was designed and tested with **Virtual Desktop** and the **VDXR** runtime.
 
 > This repository only contains the mod files. No game files are included: you need to own a legal copy of Ion Fury.
 
