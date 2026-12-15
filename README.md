@@ -45,6 +45,8 @@ Your game folder should look like this:
 
 The game should then launch in VR.
 
+> Note: the game's first screens (title menu, etc.) are displayed in 2D/flat mode.
+
 ## Status
 
 In development.
