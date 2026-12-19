@@ -54,6 +54,10 @@ The game should then launch in VR.
 
 > Note: the game's first screens (title menu, etc.) are displayed in 2D/flat mode.
 
+## Controls
+
+![Ion Fury VR controls for Quest / Touch controllers](docs/controls.png)
+
 ## Status
 
 In development.
